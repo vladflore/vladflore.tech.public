@@ -341,3 +341,17 @@
     width: auto;
   }
 }
+
+/* Wide tables scroll on their own instead of pushing the page sideways. */
+@media (max-width: 684px) {
+  .post-content table {
+    display: block;
+    overflow-x: auto;
+    min-width: 0; /* the theme's 400px is wider than a phone's text column */
+  }
+
+  .post-content p,
+  .post-content li {
+    overflow-wrap: anywhere;
+  }
+}
